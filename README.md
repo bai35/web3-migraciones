@@ -5,8 +5,7 @@ entrenamiento de un gimnasio. Usa **Entity Framework Core + SQL Server** y segur
 (**ADMIN, ENTRENADOR, SOCIO**).
 
 En esta versión el esquema de la base de datos se define en el código (`Models/` + `Data/GimnasioDbContext.cs`)
-y se crea con **migraciones**. La otra versión (`GimnasioApi-DbFirst`) hace lo mismo partiendo de un script SQL
-con `Scaffold-DbContext`.
+y se crea con **migraciones**.
 
 ## Requisitos
 - .NET SDK 8
